@@ -425,3 +425,27 @@ Test Steps:
 Test Data: Mob
 
 Expected Result: Relevant products matching the partial search keyword should be displayed.
+
+
+TC_CART_001 – Verify Add Product to Cart
+
+Module: Add to Cart
+
+Test Scenario: Verify that a user can successfully add a product to the shopping cart.
+
+Preconditions:
+
+- User is on the e-commerce website.
+- At least one product is available.
+
+Test Steps:
+
+1. Open the e-commerce website.
+2. Search for a product (e.g., Mobile).
+3. Open the product details page.
+4. Click on the Add to Cart button.
+5. Open the shopping cart.
+
+Test Data: Mobile
+
+Expected Result: The selected product should be successfully added to the shopping cart and displayed in the cart.
