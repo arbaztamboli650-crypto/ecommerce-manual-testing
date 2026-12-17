@@ -449,3 +449,27 @@ Test Steps:
 Test Data: Mobile
 
 Expected Result: The selected product should be successfully added to the shopping cart and displayed in the cart.
+
+
+TC_CART_002 – Verify Remove Product from Cart
+
+Module: Add to Cart
+
+Test Scenario: Verify that a user can remove a product from the shopping cart.
+
+Preconditions:
+
+- User is on the e-commerce website.
+- At least one product is already added to the cart.
+
+Test Steps:
+
+1. Open the e-commerce website.
+2. Open the shopping cart.
+3. Select the added product.
+4. Click on the Remove button.
+5. Check the shopping cart.
+
+Test Data: Added Mobile Product
+
+Expected Result: The selected product should be removed from the shopping cart.
