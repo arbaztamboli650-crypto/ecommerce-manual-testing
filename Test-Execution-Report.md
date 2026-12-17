@@ -31,3 +31,15 @@ Test cases are documented. Actual execution is pending.
 
 ## Prepared By
 Arbaz Tamboli
+
+
+
+## Additional Test Execution Results
+
+| Test Case ID | Test Scenario | Actual Result | Status |
+|---|---|---|---|
+| TC_REG_005 | Registration with Weak Password | Website accepted weak password 123 | FAIL |
+
+**Observation:** The website allows registration with a weak password.
+
+**Potential Bug:** Weak password validation is missing or insufficient.
