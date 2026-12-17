@@ -402,3 +402,26 @@ Test Steps:
 Test Data: Blank
 
 Expected Result: The website should display a validation message or should not perform the search.
+
+
+TC_SEARCH_004 – Verify Search with Partial Product Name
+
+Module: Search Product
+
+Test Scenario: Verify that a user can search for a product using a partial product name.
+
+Preconditions:
+
+- User is on the e-commerce website.
+- Search bar is visible.
+
+Test Steps:
+
+1. Open the e-commerce website.
+2. Click on the search bar.
+3. Enter a partial product name (e.g., Mob).
+4. Click on the Search button.
+
+Test Data: Mob
+
+Expected Result: Relevant products matching the partial search keyword should be displayed.
