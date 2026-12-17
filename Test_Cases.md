@@ -290,3 +290,24 @@ Test Steps:
 Expected Result: The system should display an email validation message and should not create the account.
 
 Status: Not Executed
+
+Test Case 14: Verify Registration with Empty Fields
+
+Test Case ID: TC_REG_004
+
+Module: Registration
+
+Test Scenario: Verify registration without entering any details.
+
+Precondition: User is on the Registration page.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Register.
+3. Leave all required fields empty.
+4. Click on Register button.
+
+Expected Result: The system should display validation messages for required fields and should not create an account.
+
+Status: Not Executed
