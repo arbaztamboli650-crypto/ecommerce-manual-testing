@@ -473,3 +473,27 @@ Test Steps:
 Test Data: Added Mobile Product
 
 Expected Result: The selected product should be removed from the shopping cart.
+
+
+TC_CART_003 – Verify Update Product Quantity in Cart
+
+Module: Add to Cart
+
+Test Scenario: Verify that a user can increase or decrease the quantity of a product in the cart.
+
+Preconditions:
+
+- User is on the e-commerce website.
+- A product is already added to the cart.
+
+Test Steps:
+
+1. Open the e-commerce website.
+2. Open the shopping cart.
+3. Locate the product quantity option.
+4. Increase the quantity from 1 to 2.
+5. Check the updated quantity and total price.
+
+Test Data: Quantity = 2
+
+Expected Result: The product quantity and total price should be updated correctly.
