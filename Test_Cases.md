@@ -221,3 +221,26 @@ Test Steps:
 Expected Result: The system should handle extra spaces according to the email validation requirements and display the appropriate result.
 
 Status: Not Executed
+
+Test Case 11: Verify New User Registration
+
+Test Case ID: TC_REG_001
+
+Module: Registration
+
+Test Scenario: Verify registration with valid user details.
+
+Precondition: User must have a valid email address and must not already be registered.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Sign Up or Register.
+3. Enter valid name.
+4. Enter valid email address.
+5. Enter a valid password.
+6. Click on Register button.
+
+Expected Result: The user account should be created successfully and a confirmation message should be displayed.
+
+Status: Not Executed
