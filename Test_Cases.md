@@ -66,3 +66,25 @@ Test Steps:
 Expected Result: Validation messages should be displayed, and the user should not be logged in.
 
 Status: Not Executed
+
+Test Case 4: Verify Login with Invalid Email Format
+
+Test Case ID: TC_LOGIN_004
+
+Module: Login
+
+Test Scenario: Verify login using an invalid email format.
+
+Precondition: User is on the Login page.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Enter an invalid email (e.g. arbaz@gmail).
+4. Enter a valid password.
+5. Click on Login button.
+
+Expected Result: The system should display an invalid email validation message and should not log in the user.
+
+Status: Not Executed
