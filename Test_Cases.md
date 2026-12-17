@@ -244,3 +244,26 @@ Test Steps:
 Expected Result: The user account should be created successfully and a confirmation message should be displayed.
 
 Status: Not Executed
+
+Test Case 12: Verify Registration with Existing Email
+
+Test Case ID: TC_REG_002
+
+Module: Registration
+
+Test Scenario: Verify registration using an email that is already registered.
+
+Precondition: An account must already exist with the email address.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Register.
+3. Enter a valid name.
+4. Enter an already registered email address.
+5. Enter a valid password.
+6. Click on Register button.
+
+Expected Result: The system should prevent duplicate registration and display an appropriate error message.
+
+Status: Not Executed
