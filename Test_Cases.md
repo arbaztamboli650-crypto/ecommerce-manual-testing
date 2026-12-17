@@ -199,3 +199,25 @@ Test Steps:
 Expected Result: The system should send a password reset link or instructions to the registered email address.
 
 Status: Not Executed
+
+Test Case 10: Verify Login with Spaces in Email
+
+Test Case ID: TC_LOGIN_010
+
+Module: Login
+
+Test Scenario: Verify login when email contains leading or trailing spaces.
+
+Precondition: User must have a registered account.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Enter a registered email with spaces before or after it.
+4. Enter a valid password.
+5. Click on Login button.
+
+Expected Result: The system should handle extra spaces according to the email validation requirements and display the appropriate result.
+
+Status: Not Executed
