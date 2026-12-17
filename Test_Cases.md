@@ -334,3 +334,25 @@ Test Steps:
 Expected Result: The system should display a password strength validation message and should not create the account if the password does not meet the required policy.
 
 Status: Not Executed
+
+TC_SEARCH_001 – Verify Search with Valid Product Name
+
+Module: Search Product
+
+Test Scenario: Verify that a user can search for a product using a valid product name.
+
+Preconditions:
+
+- User is on the e-commerce website.
+- Search bar is visible.
+
+Test Steps:
+
+1. Open the e-commerce website.
+2. Click on the search bar.
+3. Enter a valid product name (e.g., Mobile).
+4. Click on the Search button.
+
+Test Data: Mobile
+
+Expected Result: Relevant products related to the searched product should be displayed.
