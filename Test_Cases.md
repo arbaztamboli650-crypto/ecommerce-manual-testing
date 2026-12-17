@@ -110,3 +110,25 @@ Test Steps:
 Expected Result: The system should display an appropriate error message and should not allow login.
 
 Status: Not Executed
+
+Test Case 6: Verify Password Masking
+
+Test Case ID: TC_LOGIN_006
+
+Module: Login
+
+Test Scenario: Verify that the password is hidden while entering it.
+
+Precondition: User is on the Login page.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Enter a valid email address.
+4. Enter a password.
+5. Observe the password field.
+
+Expected Result: The password should be displayed as masked characters (dots or bullets), not as plain text.
+
+Status: Not Executed
