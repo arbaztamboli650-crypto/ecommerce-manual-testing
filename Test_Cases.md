@@ -379,3 +379,26 @@ Test Steps:
 Test Data: XYZ12345
 
 Expected Result: A message such as "No products found" should be displayed.
+
+
+TC_SEARCH_003 – Verify Search with Empty Search Field
+
+Module: Search Product
+
+Test Scenario: Verify that the website handles an empty search field.
+
+Preconditions:
+
+- User is on the e-commerce website.
+- Search bar is visible.
+
+Test Steps:
+
+1. Open the e-commerce website.
+2. Click on the search bar.
+3. Keep the search field empty.
+4. Click on the Search button.
+
+Test Data: Blank
+
+Expected Result: The website should display a validation message or should not perform the search.
