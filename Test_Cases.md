@@ -267,3 +267,26 @@ Test Steps:
 Expected Result: The system should prevent duplicate registration and display an appropriate error message.
 
 Status: Not Executed
+
+Test Case 13: Verify Registration with Invalid Email
+
+Test Case ID: TC_REG_003
+
+Module: Registration
+
+Test Scenario: Verify registration using an invalid email format.
+
+Precondition: User is on the Registration page.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Register.
+3. Enter a valid name.
+4. Enter an invalid email (e.g. arbaz@gmail).
+5. Enter a valid password.
+6. Click on Register button.
+
+Expected Result: The system should display an email validation message and should not create the account.
+
+Status: Not Executed
