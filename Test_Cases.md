@@ -311,3 +311,26 @@ Test Steps:
 Expected Result: The system should display validation messages for required fields and should not create an account.
 
 Status: Not Executed
+
+Test Case 15: Verify Registration with Weak Password
+
+Test Case ID: TC_REG_005
+
+Module: Registration
+
+Test Scenario: Verify registration using a weak password.
+
+Precondition: User is on the Registration page.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Register.
+3. Enter a valid name.
+4. Enter a valid email address.
+5. Enter a weak password (e.g. 123).
+6. Click on Register button.
+
+Expected Result: The system should display a password strength validation message and should not create the account if the password does not meet the required policy.
+
+Status: Not Executed
