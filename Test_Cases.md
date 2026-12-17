@@ -88,3 +88,25 @@ Test Steps:
 Expected Result: The system should display an invalid email validation message and should not log in the user.
 
 Status: Not Executed
+
+Test Case 5: Verify Login with Unregistered Email
+
+Test Case ID: TC_LOGIN_005
+
+Module: Login
+
+Test Scenario: Verify login using an email that is not registered.
+
+Precondition: User is on the Login page.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Enter an unregistered email address.
+4. Enter a valid password.
+5. Click on Login button.
+
+Expected Result: The system should display an appropriate error message and should not allow login.
+
+Status: Not Executed
