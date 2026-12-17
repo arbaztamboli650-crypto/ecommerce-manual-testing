@@ -177,3 +177,25 @@ Test Steps:
 Expected Result: The Login button should submit the credentials and redirect the user to the account dashboard after successful authentication.
 
 Status: Not Executed
+
+Test Case 9: Verify Forgot Password Functionality
+
+Test Case ID: TC_LOGIN_009
+
+Module: Login
+
+Test Scenario: Verify Forgot Password functionality.
+
+Precondition: User must have a registered email address.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Click on Forgot Password.
+4. Enter the registered email address.
+5. Click on Submit button.
+
+Expected Result: The system should send a password reset link or instructions to the registered email address.
+
+Status: Not Executed
