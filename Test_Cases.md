@@ -155,3 +155,25 @@ Test Steps:
 Expected Result: Password should become visible when Show is selected and hidden when Hide is selected.
 
 Status: Not Executed
+
+Test Case 8: Verify Login Button Functionality
+
+Test Case ID: TC_LOGIN_008
+
+Module: Login
+
+Test Scenario: Verify login button behavior after entering valid credentials.
+
+Precondition: User must have a registered account.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Enter a valid email address.
+4. Enter a valid password.
+5. Click on Login button.
+
+Expected Result: The Login button should submit the credentials and redirect the user to the account dashboard after successful authentication.
+
+Status: Not Executed
