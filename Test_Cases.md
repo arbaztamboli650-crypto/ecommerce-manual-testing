@@ -548,3 +548,29 @@ Expected Result: The cart total should be ₹2,000 (excluding any additional cha
 **Expected Result:** Both selected products should be displayed correctly in the shopping cart.
 
 **Status:** Not Executed
+
+
+
+### TC_CART_006 – Verify Cart After Page Refresh
+
+**Module:** Shopping Cart
+
+**Test Scenario:** Verify that cart products remain available after refreshing the page.
+
+**Preconditions:**
+- User is on the e-commerce website.
+- At least one product is added to the cart.
+
+**Test Steps:**
+1. Open the e-commerce website.
+2. Add a product to the cart.
+3. Open the shopping cart.
+4. Refresh the page.
+5. Check the shopping cart.
+
+**Test Data:** Mobile
+
+**Expected Result:** The previously added product should remain in the shopping cart after page refresh.
+
+**Status:** Not Executed
+
