@@ -497,3 +497,27 @@ Test Steps:
 Test Data: Quantity = 2
 
 Expected Result: The product quantity and total price should be updated correctly.
+
+
+TC_CART_004 – Verify Cart Total Price
+
+Module: Add to Cart
+
+Test Scenario: Verify that the cart displays the correct total price of added products.
+
+Preconditions:
+
+- User is on the e-commerce website.
+- At least one product is added to the cart.
+
+Test Steps:
+
+1. Open the e-commerce website.
+2. Add a product to the cart.
+3. Open the shopping cart.
+4. Check the product price.
+5. Check the cart total price.
+
+Test Data: Product Price = ₹1,000, Quantity = 2
+
+Expected Result: The cart total should be ₹2,000 (excluding any additional charges or discounts).
