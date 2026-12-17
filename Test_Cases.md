@@ -132,3 +132,26 @@ Test Steps:
 Expected Result: The password should be displayed as masked characters (dots or bullets), not as plain text.
 
 Status: Not Executed
+
+Test Case 7: Verify Show/Hide Password Functionality
+
+Test Case ID: TC_LOGIN_007
+
+Module: Login
+
+Test Scenario: Verify that the user can show and hide the entered password.
+
+Precondition: User is on the Login page.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Enter a password.
+4. Click on the eye icon.
+5. Observe the password.
+6. Click on the eye icon again.
+
+Expected Result: Password should become visible when Show is selected and hidden when Hide is selected.
+
+Status: Not Executed
