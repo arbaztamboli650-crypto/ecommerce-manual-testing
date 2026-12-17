@@ -44,3 +44,25 @@ Test Steps:
 Expected Result: An appropriate error message should be displayed, and the user should not be logged in.
 
 Status: Not Executed
+
+Test Case 3: Verify Login with Empty Fields
+
+Test Case ID: TC_LOGIN_003
+
+Module: Login
+
+Test Scenario: Verify login without entering email and password.
+
+Precondition: User is on the Login page.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Leave the email field empty.
+4. Leave the password field empty.
+5. Click on Login button.
+
+Expected Result: Validation messages should be displayed, and the user should not be logged in.
+
+Status: Not Executed
