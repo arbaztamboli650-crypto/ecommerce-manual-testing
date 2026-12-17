@@ -22,3 +22,25 @@ Test Steps:
 Expected Result: User should successfully log in.
 
 Status: Not Executed
+
+Test Case 2: Verify Login with Invalid Password
+
+Test Case ID: TC_LOGIN_002
+
+Module: Login
+
+Test Scenario: Verify login with an invalid password.
+
+Precondition: User must be registered.
+
+Test Steps:
+
+1. Open the ecommerce website.
+2. Click on Login.
+3. Enter a valid email.
+4. Enter an invalid password.
+5. Click on Login button.
+
+Expected Result: An appropriate error message should be displayed, and the user should not be logged in.
+
+Status: Not Executed
