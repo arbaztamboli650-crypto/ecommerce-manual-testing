@@ -1,9 +1,16 @@
-# ecommerce-manual-testing
+
+# E-Commerce Manual Testing Project
+
 Manual Testing Project covering Test Cases, Test Scenarios, Functional Testing, Bug Reports and Test Execution for an E-Commerce Website.
-# E-Commerce Website Manual Testing
 
 ## Project Overview
-This project focuses on manual testing of an e-commerce website.
+This project focuses on testing the functionality of an E-Commerce Website to identify defects and verify expected behavior.
+
+## Modules Covered
+- Login
+- User Registration
+- Product Search
+- Shopping Cart
 
 ## Testing Types
 - Functional Testing
@@ -13,17 +20,17 @@ This project focuses on manual testing of an e-commerce website.
 
 ## Deliverables
 - Test Scenarios
-- Test Cases
+- 25 Test Cases
 - Bug Reports
 - Test Execution Report
 
 ## Tools Used
 - Manual Testing
 - GitHub
-- Excel
+- MS Excel
 
 ## Author
 Arbaz Tamboli
 
 ## Project Status
-In Progress
+Test Case Documentation Completed.
