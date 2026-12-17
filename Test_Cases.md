@@ -521,3 +521,30 @@ Test Steps:
 Test Data: Product Price = ₹1,000, Quantity = 2
 
 Expected Result: The cart total should be ₹2,000 (excluding any additional charges or discounts).
+
+
+
+### TC_CART_005 – Verify Multiple Products in Cart
+
+**Module:** Add to Cart
+
+**Test Scenario:** Verify that a user can add multiple products to the shopping cart.
+
+**Preconditions:**
+- User is on the e-commerce website.
+- Multiple products are available.
+
+**Test Steps:**
+1. Open the e-commerce website.
+2. Search for the first product.
+3. Click on Add to Cart.
+4. Search for the second product.
+5. Click on Add to Cart.
+6. Open the shopping cart.
+7. Verify both products.
+
+**Test Data:** Mobile and Laptop
+
+**Expected Result:** Both selected products should be displayed correctly in the shopping cart.
+
+**Status:** Not Executed
