@@ -356,3 +356,26 @@ Test Steps:
 Test Data: Mobile
 
 Expected Result: Relevant products related to the searched product should be displayed.
+
+
+TC_SEARCH_002 – Verify Search with Invalid Product Name
+
+Module: Search Product
+
+Test Scenario: Verify that the website handles an invalid product search correctly.
+
+Preconditions:
+
+- User is on the e-commerce website.
+- Search bar is visible.
+
+Test Steps:
+
+1. Open the e-commerce website.
+2. Click on the search bar.
+3. Enter an invalid product name (e.g., XYZ12345).
+4. Click on the Search button.
+
+Test Data: XYZ12345
+
+Expected Result: A message such as "No products found" should be displayed.
