@@ -15,10 +15,10 @@ Manual Testing
 
 ## Test Execution Summary
 
-| Total Test Cases | 25 |
+| Total Test Cases | 26 |
 | Passed | 0 |
 | Failed | 0 |
-| Not Executed | 25 |
+| Not Executed | 26 |
 
 ## Test Environment
 Android Mobile Browser
