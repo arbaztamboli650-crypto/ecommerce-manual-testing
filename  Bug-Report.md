@@ -34,7 +34,7 @@ To be updated after actual test execution.
 
 
 
-## BUG_001 – Weak Password Accepted
+## BUG_002 – Weak Password Accepted
 
 **Module:** Registration
 
